@@ -12,8 +12,3 @@ A collection of console-based C++ projects built to practice procedural programm
 ## Build & Run
 
 > **Platform Note:** These projects use Windows-specific console commands (`system("cls")` and `system("color ...")`) for screen clearing and color feedback, so they are intended to be compiled and run on Windows.
-
-Using `g++` (MinGW):
-```bash
-g++ 01-rock-paper-scissors/main.cpp -o rps.exe
-./rps.exe
